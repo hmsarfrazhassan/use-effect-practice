@@ -1,0 +1,31 @@
+@reference "tailwindcss";
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 flex justify-center items-center rounded-md cursor-pointer active:ring-1;
+  }
+
+  .btn-sm {
+    @apply min-w-24 h-10;
+  }
+
+  .btn-md {
+    @apply min-w-24 h-12;
+  }
+
+  .btn-lg {
+    @apply min-w-24 h-16;
+  }
+
+  .btn-primary {
+    @apply bg-blue-700 text-white active:ring-blue-300;
+  }
+
+  .btn-secondary {
+    @apply bg-slate-700 text-white active:ring-slate-300;
+  }
+
+  .btn-warning {
+    @apply bg-amber-700 text-white active:ring-amber-300;
+  }
+}
